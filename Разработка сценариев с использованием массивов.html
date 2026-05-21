@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Исходные данные <b id="ishod">('веб-дизайн', 'математика', 'программирование', 'руссский язык','литература','химия')</b>
+    <script>
+         var c=prompt('введите первый элемент');
+         var v=prompt('введите второй  элемент');
+         var d=prompt('введите третий элемент');
+         var e=prompt('введите четвертый элемент');
+         var r=prompt('введите пятый элемент');
+         var a=['веб-дизайн', 'математика', 'программирование', 'руссский язык','литература','химия'];
+         var b=a.concat(c,v,d,e,r);
+         document.write('полученный массив', + b +  ,'<br>' );
+        a=b.sort();
+         document.write('Отсортированный массив', + a +, '<br>');
+
+    </script>
+</body>
+</html>
+
